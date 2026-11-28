@@ -21,6 +21,7 @@ I build fast, responsive web apps — news portals, e-commerce platforms and bus
 
 | Project | What it is | Tech |
 |---|---|---|
+| Bangla Print — News Portal | Bengali news portal — backend & admin panel (roles & permissions, posts, video, polls, ads, reports) | [Live site](https://banglaprint.com) |
 | Fully Responsive Sidebar | Customizable responsive sidebar with smooth animations | Next.js, TypeScript, Tailwind CSS, ShadCN |
 | Laptop World | Full-stack laptop e-commerce — catalogue, cart, dashboards, Stripe payments, order tracking | React, Node.js, Express, MongoDB, Tailwind, Firebase |
 | Digitic E-commerce | E-commerce store — admin panel + API | React, Vite, Node.js, Express, MongoDB |
